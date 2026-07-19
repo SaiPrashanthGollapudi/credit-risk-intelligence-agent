@@ -21,7 +21,6 @@ foir = (existing_emi / monthly_income) * 100
 
 # Predict Button
 if st.button("Predict Credit Risk"):
-
     input_data = pd.DataFrame([{
         "years_in_job": years_in_job,
         "age": age,
@@ -40,11 +39,9 @@ if st.button("Predict Credit Risk"):
     probabilities = model.predict_proba(input_data)
 
     predicted_class = prediction[0]
-
     pd_probability = probabilities[0][1]
 
     st.subheader("Prediction Result")
-
     st.write(f"Probability of Default: {pd_probability:.2%}")
 
     if predicted_class == 1:

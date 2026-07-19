@@ -1,4 +1,28 @@
+# Virtual Environment
 .venv/
+
+# Environment Variables
+.env
+
+# Python
 __pycache__/
-.ipynb_checkpoints/
 *.pyc
+*.pyo
+*.pyd
+
+# Streamlit
+.streamlit/
+
+# Logs
+logs/
+
+# Chroma DB
+chroma_db/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
